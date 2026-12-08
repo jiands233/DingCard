@@ -29,6 +29,7 @@ const KEPT_DECORATION: Partial<Record<FreeformTemplateSeriesId, readonly string[
   'food-review': ['评分'],
   resume: ['关于我', '工作与教育'],
   'qa-card': ['问'],
+  'cyanotype-flora': ['野生'],
 }
 
 function freeformTemplates() {

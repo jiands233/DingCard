@@ -172,6 +172,13 @@ export const TEMPLATE_FACETS: Record<TemplateSeriesId, TemplateFacets> = {
   'kinetic-type': facets(['event'], ['bold', 'minimal'], ['white', 'blue', 'black', 'red']),
   'ink-salon': facets(['event', 'invite'], ['chinese', 'literary'], ['beige', 'black', 'red']),
   'sonic-art': facets(['event', 'promo'], ['bold'], ['black', 'green', 'blue', 'pink']),
+  // Avant-garde collection
+  'acid-bloom': facets(['social', 'promo'], ['bold', 'editorial'], ['black', 'purple', 'green']),
+  'cyanotype-flora': facets(['event', 'social'], ['editorial', 'literary'], ['blue', 'white']),
+  'paper-theatre': facets(['event', 'invite'], ['editorial', 'retro'], ['beige', 'red', 'black']),
+  'type-riot': facets(['event', 'social'], ['bold'], ['yellow', 'black', 'red']),
+  'hanzi-rift': facets(['event', 'social'], ['chinese', 'bold'], ['beige', 'black', 'red']),
+  'out-of-orbit': facets(['social', 'event'], ['editorial', 'bold'], ['beige', 'black', 'orange']),
   // Everyday sheets for a first design.
   'morning-note': facets(['social'], ['elegant', 'literary'], ['beige', 'orange']),
   'tip-list': facets(['social', 'office'], ['minimal'], ['white', 'blue']),

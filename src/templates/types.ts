@@ -126,6 +126,13 @@ export type FreeformPosterSeriesId =
   | 'kinetic-type'
   | 'ink-salon'
   | 'sonic-art'
+  // Avant-garde collection: material experiments and art-directed typography.
+  | 'acid-bloom'
+  | 'cyanotype-flora'
+  | 'paper-theatre'
+  | 'type-riot'
+  | 'hanzi-rift'
+  | 'out-of-orbit'
   // Everyday sheets for a first design: what a beginner needs most often.
   | 'morning-note'
   | 'tip-list'
